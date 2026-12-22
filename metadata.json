@@ -1,0 +1,6 @@
+{
+  "name": "HL7 LiveLab",
+  "description": "Hands-on interactive training lab for HL7 v2.x and FHIR standards designed for HIM professionals transitioning to Clinical Interface Analyst roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
